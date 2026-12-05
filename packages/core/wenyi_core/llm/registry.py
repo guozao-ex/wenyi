@@ -116,6 +116,7 @@ PROVIDERS = register_providers(
         ProviderSpec("openai", "openai", "OpenAIClient", "OpenAIOptions"),
         ProviderSpec("openrouter", "openrouter", "OpenRouterClient", "OpenRouterOptions"),
         ProviderSpec("opencode-go", "opencode_go", "OpenCodeGoClient", "OpenCodeGoOptions"),
+        ProviderSpec("magpie", "magpie", "MagpieClient", "MagpieOptions"),
         ProviderSpec(
             "openai-compatible",
             "openai_compatible",

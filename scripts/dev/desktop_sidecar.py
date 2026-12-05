@@ -49,7 +49,7 @@ def verify_bundle(directory: Path) -> None:
         normalized = package.replace("-", "_")
         metadata = list(internal.glob(f"{normalized}-*.dist-info/METADATA"))
         assert len(metadata) == 1, f"Missing {package} metadata"
-        assert f"Version: {version(package)}\n" in metadata[0].read_text()
+        assert f"Version: {version(package)}\n" in metadata[0].read_text(encoding="utf-8")
         licenses = metadata[0].parent / "licenses"
         assert (licenses / "LICENSE").read_bytes() == (ROOT / "LICENSE").read_bytes(), package
         if package == "wenyi-core":

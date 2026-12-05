@@ -199,6 +199,7 @@ Only `models ping` sends live probes; see the [CLI reference](cli.md#model-comma
 | `openai` | `https://api.openai.com/v1` | `OPENAI_API_KEY` |
 | `openrouter` | `https://openrouter.ai/api/v1` | `OPENROUTER_API_KEY` |
 | `opencode-go` | `https://opencode.ai/zen/go/v1` | `OPENCODE_API_KEY` |
+| `magpie` | `https://magpie.edumark.work/v1` | `MAGPIE_API_KEY` |
 | `gemini` | Native API, `https://generativelanguage.googleapis.com` | `GEMINI_API_KEY`, then `GOOGLE_API_KEY` when no custom variable is set |
 | `openai-compatible` | Explicit `base_url` required | Optional `api_key_env` |
 | `orcarouter` | `https://api.orcarouter.ai/v1` | `ORCAROUTER_API_KEY` |

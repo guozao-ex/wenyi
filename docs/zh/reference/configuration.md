@@ -189,6 +189,7 @@ llm:
 | `openai` | `https://api.openai.com/v1` | `OPENAI_API_KEY` |
 | `openrouter` | `https://openrouter.ai/api/v1` | `OPENROUTER_API_KEY` |
 | `opencode-go` | `https://opencode.ai/zen/go/v1` | `OPENCODE_API_KEY` |
+  | `magpie` | `https://magpie.edumark.work/v1` | `MAGPIE_API_KEY` |
 | `gemini` | 原生 API，`https://generativelanguage.googleapis.com` | 未指定自定义变量时，先 `GEMINI_API_KEY`，再 `GOOGLE_API_KEY` |
 | `openai-compatible` | 必须显式设置 `base_url` | 可选 `api_key_env` |
 | `orcarouter` | `https://api.orcarouter.ai/v1` | `ORCAROUTER_API_KEY` |

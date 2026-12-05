@@ -7,6 +7,7 @@ export const hostedProviders: Readonly<Record<string, string>> = {
   gemini: "Gemini",
   openrouter: "OpenRouter",
   "opencode-go": "OpenCode Go",
+  magpie: "Magpie",
   orcarouter: "OrcaRouter",
 };
 
